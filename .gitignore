@@ -1,26 +1,17 @@
-
-# Dependencies
+# Dépendances et builds
 node_modules/
+dist/
+.firebase/
+*.tsbuildinfo
 
-# Python
-__pycache__/
-*.pyc
-.venv/
-venv/
-
-# Environment variables and secrets
+# Secrets locaux (le modèle commitable est frontend/.env.example)
 .env
 .env.*
 !.env.example
 
-# Build files
-dist/
-build/
-.next/
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Logs
+# Logs et éditeurs
 *.log
+.DS_Store
+.idea/
+.vscode/*
+!.vscode/extensions.json
