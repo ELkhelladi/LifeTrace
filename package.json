@@ -1,0 +1,17 @@
+{
+  "name": "life-trace",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Life Trace — mémoire personnelle avec IA hybride (Gemini Nano local + Gemini Cloud)",
+  "engines": { "node": ">=20.19.0" },
+  "scripts": {
+    "setup": "node scripts/setup.mjs",
+    "doctor": "node scripts/doctor.mjs",
+    "dev": "npm --prefix frontend run dev",
+    "build": "npm --prefix frontend run build",
+    "preview": "npm --prefix frontend run preview",
+    "lint": "npm --prefix frontend run lint",
+    "deploy:rules": "npx firebase-tools deploy --only firestore:rules --config backend/firebase.json",
+    "deploy:web": "npm run build && npx firebase-tools deploy --only hosting --config backend/firebase.json"
+  }
+}
